@@ -1,5 +1,5 @@
 {
-	"geode": "v5.0.0",
+	"geode": "5.11.2",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
@@ -10,9 +10,5 @@
 	"name": "example text test",
 	"version": "v1.0.0",
 	"developer": "unkown",
-	"description": "nothing",
-	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
-	}
+	"description": "nothing"
 }
-
