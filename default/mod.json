@@ -1,17 +1,18 @@
 {
-	"geode": "{{ geode }}",
+	"geode": "v5.0.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "{{ id }}",
-	"name": "{{ name }}",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
+	"id": "testing.mod",
+	"name": "example text test",
+	"version": "v1.0.0",
+	"developer": "unkown",
+	"description": "nothing",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	}
 }
+
